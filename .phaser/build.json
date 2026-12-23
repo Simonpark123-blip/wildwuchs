@@ -1,0 +1,18 @@
+{
+  "site": "https://phaser.io",
+  "run": "wildwuchs-mxzt94ta",
+  "game": "wafL9wxQ1HM",
+  "design": "JtrFZwQjLL7",
+  "slug": "wildwuchs",
+  "title": "Wildwuchs",
+  "kind": "design",
+  "prototype": true,
+  "watch": "https://phaser.io/agent/watch/r3vprkkpzib8",
+  "desk": "https://phaser.io/agent/wildwuchs",
+  "crewRoom": "https://phaser.io/agent/bots/crew?design=wildwuchs",
+  "cli": "0.8.1",
+  "made": "2026-12-23T07:27:58.549Z",
+  "core": "2d",
+  "screen": "1280x720",
+  "engine": "v3-82bf126"
+}
