@@ -25,5 +25,8 @@
     "credits": "node phaser/cli/bin/phaser-ae.mjs credits",
     "gdd": "node phaser/cli/bin/phaser-ae.mjs gdd",
     "idea": "node phaser/cli/bin/phaser-ae.mjs idea"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.0"
   }
 }
