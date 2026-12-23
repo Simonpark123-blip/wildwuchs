@@ -1,0 +1,4 @@
+- region "Game loading" [ref=e6]:
+  - progressbar "Loading" [ref=e8]
+  - paragraph [ref=e9]: 0%
+  - status [ref=e10]: Loading

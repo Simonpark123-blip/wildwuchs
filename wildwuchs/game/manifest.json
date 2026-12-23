@@ -1,0 +1,40 @@
+{
+  "name": "wildwuchs",
+  "screen": {
+    "width": 1280,
+    "height": 720,
+    "fit": "letterbox",
+    "background": "#277d88"
+  },
+  "seed": 95775,
+  "backgroundPolicy": "pause",
+  "packs": [
+    {
+      "id": "core-2d"
+    },
+    {
+      "id": "typography"
+    },
+    {
+      "id": "ui"
+    },
+    {
+      "id": "ui-skins"
+    },
+    {
+      "id": "save",
+      "options": {
+        "namespace": "wildwuchs"
+      }
+    },
+    {
+      "id": "nav"
+    },
+    {
+      "id": "bars"
+    },
+    {
+      "id": "ui-skin-wood"
+    }
+  ]
+}
