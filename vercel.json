@@ -1,6 +1,6 @@
 {
-    "buildCommand": "npm run build",
-    "installCommand": "npm install",
-    "outputDirectory": "dist",
-    "framework": null
-  }
+  "installCommand": "npm install",
+  "buildCommand": "npm run -s packs -- add core-2d && npm run build",
+  "outputDirectory": "dist",
+  "framework": null
+}
