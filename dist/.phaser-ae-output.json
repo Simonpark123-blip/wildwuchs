@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "files": {
+    "build.json": "ad4dc46b7f156f0bfcd4ce18e26975ad3b3c39b0c269cf7d05c6fa702d15e8bc",
+    "game.js": "a9d8536c3c99e1cb5fde2d4575f743916f33227e4cd219b4372b8357b3320735",
+    "index.html": "bf99024b730d5960590e4a2522e9ff2fe8887c4bef783668a81809a15443e058",
+    "text-shaper.wasm": "67cf5be0116894e5b38038ddbd4fc9b0bf979317b3ecdbd0ece2d67edc960f7d",
+    "workers/nav-path.js": "6833f19a5053be1a5d93ff2c2e9577fefc33fdebc8834408404de73b22c7d275"
+  }
+}
