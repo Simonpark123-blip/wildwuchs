@@ -10,10 +10,22 @@
   "backgroundPolicy": "pause",
   "packs": [
     {
-      "id": "core-2d"
+      "id": "typography"
     },
     {
-      "id": "typography"
+      "id": "backdrops"
+    },
+    {
+      "id": "backdrop-sky"
+    },
+    {
+      "id": "backdrop-stars"
+    },
+    {
+      "id": "render-texture"
+    },
+    {
+      "id": "core-2d"
     },
     {
       "id": "ui"

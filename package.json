@@ -1,4 +1,3 @@
-
 {
   "name": "wildwuchs",
   "private": true,
@@ -9,7 +8,8 @@
     "serve": "node phaser/cli/bin/phaser-ae.mjs serve",
     "smoke": "node phaser/bin/bake.mjs smoke game",
     "play": "node phaser/cli/bin/phaser-ae.mjs play",
-    "bake": "node phaser/bin/bake.mjs game"
+    "bake": "node phaser/bin/bake.mjs game",
+    "packs": "node phaser/cli/bin/phaser-ae.mjs packs"
   },
   "devDependencies": {
     "tsx": "^4.20.0",
