@@ -1,5 +1,5 @@
 {
-  "installCommand": "npm install --include=dev",
+  "installCommand": "npm install --include=dev; npm ci --prefix phaser --include=dev",
   "buildCommand": "npm run -s build",
   "outputDirectory": "dist",
   "framework": null
